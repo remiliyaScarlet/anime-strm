@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用文档与排障 FAQ
+    url: https://anistrm.vjujike.top/docs/faq/
+    about: 常见问题先看这里
+  - name: 联系作者（购买/激活/退款）
+    url: https://anistrm.vjujike.top/docs/guide/contact
+    about: 附订单号发邮件，不要在 Issue 里公开订单信息

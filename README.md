@@ -1,0 +1,28 @@
+# AnimeSTRM
+
+个人媒体库管理中间件：把网盘与追番资源整理成 STRM，Emby 直接刮削播放。
+
+**官网与文档**：https://anistrm.vjujike.top/docs/
+**购买授权**：https://anistrm.vjujike.top/buy
+**联系作者**：misaka20008@gmail.com · QQ 1115880511
+
+> 本仓库用于产品介绍与问题反馈（Issues），不含源代码。使用问题请先看[文档](https://anistrm.vjujike.top/docs/)与[排障 FAQ](https://anistrm.vjujike.top/docs/faq/)。
+
+## 功能一览
+
+- **追番订阅**：订阅更新自动入库生成 STRM，Emby 联动通知，播放解析。
+- **网盘库转存**：115 / 夸克 / 阿里云盘分享转存入库，字幕与伴生文件（nfo、海报）落盘。
+- **网盘库订阅追剧**：每日自动检查分享新集，只转存新增；分享失效可换绑续订，完结自动停订。
+- **网盘同步**：115 / 夸克 / 阿里云盘整夹绑定同步，定时调度、增量/全量双模式，改名与删除跟随。
+- **PanSou 网盘搜索**：聚合搜索网盘分享，点选直接转存入库；标题可 AI 翻译。
+- **AI 助手连接**：MCP 工具暴露主要功能，可让 AI 助手代为操作。
+
+## 版本
+
+免费版 / 专业版 / 旗舰版分档，区别见[功能与版本对比](https://anistrm.vjujike.top/docs/guide/editions)。发行记录见[发行说明](https://anistrm.vjujike.top/docs/install/changelog)。
+
+## 反馈问题
+
+请通过 [Issues](../../issues) 提交 Bug 或功能建议，模板会引导您填齐版本号、复现步骤与日志。**请勿在 Issue 中贴面板密码、网盘 Cookie / 令牌、授权码等敏感信息**，截图前请遮挡。
+
+购买、激活、退款问题请发邮件并附订单号，不要在 Issue 里公开订单信息。
