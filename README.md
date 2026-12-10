@@ -4,7 +4,6 @@
 
 **官网与文档**：https://anistrm.vjujike.top/docs/
 **购买授权**：https://anistrm.vjujike.top/buy
-**联系作者**：misaka20008@gmail.com · QQ 1115880511
 
 > 本仓库用于产品介绍与问题反馈（Issues），不含源代码。使用问题请先看[文档](https://anistrm.vjujike.top/docs/)与[排障 FAQ](https://anistrm.vjujike.top/docs/faq/)。
 
