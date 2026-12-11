@@ -2,8 +2,9 @@
 
 个人媒体库管理中间件：把网盘与追番资源整理成 STRM，Emby 直接刮削播放。
 
-**官网与文档**：https://anistrm.vjujike.top/docs/
-**购买授权**：https://anistrm.vjujike.top/buy
+**官网与文档**：[点此链接](https://anistrm.vjujike.top/docs/)
+
+**购买授权**：[点此链接](https://anistrm.vjujike.top/buy)
 
 > 本仓库用于产品介绍与问题反馈（Issues），不含源代码。使用问题请先看[文档](https://anistrm.vjujike.top/docs/)与[排障 FAQ](https://anistrm.vjujike.top/docs/faq/)。
 
