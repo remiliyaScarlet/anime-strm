@@ -17,8 +17,6 @@
 
 ![发现](https://anistrm.vjujike.top/docs/screenshots/discover.jpg)
 
-![搜索网盘资源](https://anistrm.vjujike.top/docs/screenshots/search.jpg)
-
 ![网盘同步](https://anistrm.vjujike.top/docs/screenshots/cloud-sync.jpg)
 
 ![动漫探索](https://anistrm.vjujike.top/docs/screenshots/anime.jpg)
