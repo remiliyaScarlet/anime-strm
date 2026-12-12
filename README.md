@@ -17,6 +17,18 @@
 - **PanSou 网盘搜索**：聚合搜索网盘分享，点选直接转存入库；标题可 AI 翻译。
 - **AI 助手连接**：MCP 工具暴露主要功能，可让 AI 助手代为操作。
 
+## 界面预览
+
+![插件中心](https://anistrm.vjujike.top/docs/screenshots/plugins.jpg)
+
+![发现](https://anistrm.vjujike.top/docs/screenshots/discover.jpg)
+
+![搜索网盘资源](https://anistrm.vjujike.top/docs/screenshots/search.jpg)
+
+![网盘同步](https://anistrm.vjujike.top/docs/screenshots/cloud-sync.jpg)
+
+![动漫探索](https://anistrm.vjujike.top/docs/screenshots/anime.jpg)
+
 ## 版本
 
 免费版 / 专业版 / 旗舰版分档，区别见[功能与版本对比](https://anistrm.vjujike.top/docs/guide/editions)。发行记录见[发行说明](https://anistrm.vjujike.top/docs/install/changelog)。
