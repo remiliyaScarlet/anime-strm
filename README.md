@@ -27,17 +27,15 @@
 
 免费版 / 专业版 / 旗舰版分档，区别见[功能与版本对比](https://anistrm.vjujike.top/docs/guide/editions)。发行记录见[发行说明](https://anistrm.vjujike.top/docs/install/changelog)。
 
-## 反馈问题
-
-请通过 [Issues](../../issues) 提交 Bug 或功能建议，模板会引导您填齐版本号、复现步骤与日志。**请勿在 Issue 中贴面板密码、网盘 Cookie / 令牌、授权码等敏感信息**，截图前请遮挡。
-
-购买、激活、退款问题请发邮件并附订单号，不要在 Issue 里公开订单信息。
-
----
-
 **官网与文档**：[点此链接](https://anistrm.vjujike.top/docs/)
 
 **购买授权**：[点此链接](https://anistrm.vjujike.top/buy)
 
-> 本仓库用于产品介绍与问题反馈（Issues），不含源代码。使用问题请先看[文档](https://anistrm.vjujike.top/docs/)与[排障 FAQ](https://anistrm.vjujike.top/docs/faq/)。
+## 反馈问题
+
+本仓库用于产品介绍与问题反馈（Issues），不含源代码。使用问题请先看[文档](https://anistrm.vjujike.top/docs/)与[排障 FAQ](https://anistrm.vjujike.top/docs/faq/)。
+
+请通过 [Issues](../../issues) 提交 Bug 或功能建议，模板会引导您填齐版本号、复现步骤与日志。**请勿在 Issue 中贴面板密码、网盘 Cookie / 令牌、授权码等敏感信息**，截图前请遮挡。
+
+购买、激活、退款问题请发邮件并附订单号，不要在 Issue 里公开订单信息。
 
