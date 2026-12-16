@@ -29,7 +29,7 @@
 
 **官网与文档**：[点此链接](https://anistrm.vjujike.top/docs/)
 
-**用 AI 部署**：把 [SKILL.md](https://raw.githubusercontent.com/remiliyaScarlet/anime-strm/main/SKILL.md) 的链接交给你的 AI 助手（Muse、Cursor 等），它会按技能帮你完成部署与首次设置；凭据始终由你自己在面板里填写。
+**用 AI 部署**：把 [SKILL.md](https://raw.githubusercontent.com/remiliyaScarlet/anime-strm/main/SKILL.md) 的链接交给你的 AI 助手（Muse、Codex、WorkBuddy 等），它会按技能帮你完成部署与首次设置；凭据始终由你自己在面板里填写。
 
 **购买授权**：[点此链接](https://anistrm.vjujike.top/buy)
 
